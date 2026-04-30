@@ -1,0 +1,35 @@
+@import url("https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+    html {
+        scroll-behavior: smooth;
+    }
+    body {
+        @apply bg-cream text-chocolate font-sans m-0;
+    }
+    #root {
+        width: 100%;
+        max-width: 100%;
+        text-align: unset;
+        border: none;
+    }
+}
+
+@layer utilities {
+    .stripe-bg {
+        background-image: repeating-linear-gradient(
+            to right,
+            #e8d5be 0px,
+            #e8d5be 28px,
+            #f5efe6 28px,
+            #f5efe6 56px
+        );
+    }
+    .wavy-card {
+        border-radius: 48% 52% 44% 56% / 56% 44% 56% 44%;
+    }
+}

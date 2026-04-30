@@ -8,12 +8,12 @@ Built with **React + TypeScript + Vite + Tailwind CSS**, deployable to Vercel wi
 
 ## Pages / Sections
 
-| Section | Description |
-|---|---|
-| **Hero** | Full-viewport stripe background, logo icon, tagline, and CTA |
-| **Menu** | Product cards for Plain Brownies (R15) and Pecan Nut Brownies (R20) |
-| **Order** | WhatsApp order form — opens a pre-filled chat to Shianne |
-| **Footer** | Contact pill with name and phone number |
+| Section    | Description                                                         |
+| ---------- | ------------------------------------------------------------------- |
+| **Hero**   | Full-viewport stripe background, logo icon, tagline, and CTA        |
+| **Menu**   | Product cards for Plain Brownies (R15) and Pecan Nut Brownies (R20) |
+| **Order**  | WhatsApp order form — opens a pre-filled chat to Shianne            |
+| **Footer** | Contact pill with name and phone number                             |
 
 ---
 

@@ -153,7 +153,7 @@ export default function Order() {
                     className="w-full flex items-center justify-center gap-3 bg-[#25D366] text-white font-bold py-4 rounded-full shadow-lg hover:bg-[#1ebe5d] transition-colors duration-300 disabled:opacity-40 disabled:cursor-not-allowed text-lg"
                 >
                     <MessageCircle className="w-6 h-6" />
-                    Send Order on WhatsApp
+                    Send Order
                 </button>
             </form>
         </section>

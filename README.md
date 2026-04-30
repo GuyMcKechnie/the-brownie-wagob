@@ -1,73 +1,75 @@
-# React + TypeScript + Vite
+# 🍫 The Brownie Wagon
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A one-page landing site for **The Brownie Wagon** — handcrafted chocolate chewy brownies by Shianne.
 
-Currently, two official plugins are available:
+Built with **React + TypeScript + Vite + Tailwind CSS**, deployable to Vercel with zero config.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+---
 
-## React Compiler
+## Pages / Sections
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+| Section | Description |
+|---|---|
+| **Hero** | Full-viewport stripe background, logo icon, tagline, and CTA |
+| **Menu** | Product cards for Plain Brownies (R15) and Pecan Nut Brownies (R20) |
+| **Order** | WhatsApp order form — opens a pre-filled chat to Shianne |
+| **Footer** | Contact pill with name and phone number |
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Tech Stack
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- [Vite](https://vite.dev/) — build tool & dev server
+- [React 19](https://react.dev/) + TypeScript
+- [Tailwind CSS v3](https://tailwindcss.com/) — utility-first styling
+- [lucide-react](https://lucide.dev/) — icons
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+---
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Getting Started
+
+```bash
+# Install dependencies
+npm install
+
+# Start dev server
+npm run dev
+
+# Production build
+npm run build
+
+# Preview production build locally
+npm run preview
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+---
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+## Project Structure
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
 ```
+src/
+├── components/
+│   ├── Hero.tsx       # Landing banner
+│   ├── Menu.tsx       # Product cards
+│   ├── Order.tsx      # WhatsApp order form
+│   └── Footer.tsx     # Contact footer
+├── App.tsx
+├── main.tsx
+└── index.css          # Tailwind directives + custom utilities
+```
+
+---
+
+## Deploying to Vercel
+
+1. Push this repo to GitHub.
+2. Go to [vercel.com](https://vercel.com) → **Add New Project** → import the repo.
+3. Vercel auto-detects Vite. Click **Deploy**.
+
+A `vercel.json` SPA rewrite rule is already included.
+
+---
+
+## Contact
+
+**Shianne** · 068-116-5666
